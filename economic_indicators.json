@@ -1,0 +1,22 @@
+[
+ {
+  "region": "North",
+  "inflation_rate": 5.4,
+  "unemployment_rate": 6.8
+ },
+ {
+  "region": "South",
+  "inflation_rate": 5.1,
+  "unemployment_rate": 5.2
+ },
+ {
+  "region": "East",
+  "inflation_rate": 5.8,
+  "unemployment_rate": 7.4
+ },
+ {
+  "region": "West",
+  "inflation_rate": 5.0,
+  "unemployment_rate": 5.6
+ }
+]
